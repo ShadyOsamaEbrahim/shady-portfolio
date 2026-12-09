@@ -12,7 +12,7 @@ window.PROFILE = {
   tagline: "I turn raw footage into stories people can't scroll past.",
   about:
     "Video editor with 5+ years producing promotional videos and social media content from concept to final delivery: scripting, filming, editing and AI-assisted video generation. I cut for rhythm, emotion and retention. Every frame has a job. I also studied front-end development, so I understand the screens my videos end up on.",
-  photo: "me.png", // your photo / AI avatar (put the file next to index.html)
+  photo: "me.jpg", // your photo / AI avatar (put the file next to index.html)
   email: "shadyosamaebrahim@gmail.com",
   whatsapp: "201210720322", // no +
   links: {

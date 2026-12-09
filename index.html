@@ -102,15 +102,21 @@ h2{font-size:clamp(48px,9vw,150px);margin-bottom:60px}
 #work{padding:0}
 .work-pin{height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding-top:70px}
 .work-head h2{font-size:clamp(44px,6.5vw,110px)}
-.card .media{max-height:52vh}
 .work-head{padding:0 4vw;display:flex;justify-content:space-between;align-items:end;margin-bottom:40px}
 .work-head h2{margin:0}
 .work-head .count{color:var(--mut);font:500 14px Inter;letter-spacing:2px}
 .rail{display:flex;gap:3vw;padding:0 4vw;width:max-content}
-.card{width:min(62vw,820px);flex-shrink:0;display:block;position:relative}
-.card .media{aspect-ratio:16/10;border-radius:18px;overflow:hidden;position:relative;background:var(--ink2)}
-.card img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .6s;filter:saturate(.8)}
-.card:hover img{transform:scale(1.02);filter:saturate(1.15)}
+.card{width:min(62vw,calc(58vh * 4 / 3),900px);flex-shrink:0;display:block;position:relative}
+.card .media{aspect-ratio:4/3;border-radius:18px;overflow:hidden;position:relative;background:var(--ink2)}
+.card img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.card:hover img{transform:scale(1)}
+.card .play{position:absolute;right:20px;bottom:20px;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 20px 12px 14px;border-radius:100px;background:rgba(10,10,11,.6);backdrop-filter:blur(10px);font-weight:600;font-size:13px;letter-spacing:1px;transition:background .4s}
+.card .play i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;background:linear-gradient(135deg,var(--pink),var(--violet))}
+.card:hover .play{background:var(--pink)}
+.card .bh{color:var(--mut);font-size:13px;margin-top:6px;display:inline-block}
+.card .bh:hover{color:var(--paper)}
+#modal .box{position:relative}
+#modal .x{position:fixed;top:24px;right:30px;font:300 44px Inter;color:var(--paper);cursor:none;z-index:2}
 .card .media:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,61,154,.35),rgba(139,92,246,.35));opacity:0;transition:opacity .5s;mix-blend-mode:screen}
 .card:hover .media:after{opacity:1}
 .card .meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:20px;gap:20px}
@@ -245,7 +251,7 @@ footer{background:var(--paper);color:#6b6671;padding:24px 4vw;display:flex;justi
 </section>
 <footer><span>© <span id="yr"></span> Shady Osama</span><span>Edited frame by frame in Alexandria</span></footer>
 
-<div id="modal"><div class="box" id="mbox"></div></div>
+<div id="modal"><span class="x">×</span><div class="box" id="mbox"></div><a id="mlink" class="pill" target="_blank" rel="noopener" style="position:fixed;bottom:28px;left:50%;transform:translateX(-50%);padding:12px 24px;font-size:13px">View full project on Behance ↗</a></div>
 
 <script src="data.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -261,7 +267,7 @@ $('#mq').innerHTML=[...words,...words].map(w=>`<span>${w}</span><b>✦</b>`).joi
 $('#manifesto').innerHTML=P.about.split(' ').map(w=>`<span class="w">${w} </span>`).join('');
 $('#stats').innerHTML=P.stats.map(s=>`<div class="stat"><b class="g" data-v="${s.value}" data-s="${s.suffix}">0</b><span>${s.label}</span></div>`).join('');
 $('#count').textContent=`(${String(PROJECTS.length).padStart(2,'0')}) projects →`;
-$('#rail').innerHTML=PROJECTS.map((p,i)=>`<a class="card" data-i="${i}" href="${p.link||'#'}" target="_blank" rel="noopener"><span class="idx">${String(i+1).padStart(2,'0')}</span><div class="media"><img src="${p.image}" alt="${p.title}" loading="lazy"></div><div class="meta"><div><h3>${p.title}</h3><div class="sub">${p.subtitle}</div></div><span class="cat">${p.category}</span></div></a>`).join('');
+$('#rail').innerHTML=PROJECTS.map((p,i)=>`<a class="card" data-i="${i}" href="${p.link||'#'}" target="_blank" rel="noopener"><span class="idx">${String(i+1).padStart(2,'0')}</span><div class="media"><img src="${p.image}" alt="${p.title}" loading="lazy">${p.video?'<span class="play"><i>▶</i>PLAY</span>':''}</div><div class="meta"><div><h3>${p.title}</h3><div class="sub">${p.subtitle}</div></div><span class="cat">${p.category}</span></div></a>`).join('');
 $('#xp').innerHTML=EXPERIENCE.map(x=>`<div class="xp-row reveal"><small>${x.date}</small><h3>${x.role}<em>${x.company}</em></h3><p>${x.text}</p></div>`).join('');
 $('#svc').innerHTML=SERVICES.map(s=>`<div class="s tilt reveal"><i>${s.icon}</i><div><h3>${s.title}</h3><p>${s.text}</p></div></div>`).join('');
 $('#sk-video').innerHTML=SKILLS.video.map(s=>`<span>${s}</span>`).join('');
@@ -274,9 +280,10 @@ $('#links').innerHTML=L.join('');
 // split text into chars
 $$('.split').forEach(el=>{const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(w=>{if(!w)return;if(/^\s+$/.test(w)){f.appendChild(document.createTextNode(' '));return}const wd=document.createElement('span');wd.className='word';[...w].forEach(ch=>{const s=document.createElement('span');s.className='char';s.textContent=ch;wd.appendChild(s)});f.appendChild(wd)});c.replaceWith(f)}else walk(c)})};walk(el)});
 // ---------- video modal ----------
-function embed(u){let m=u.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/);if(m)return`<iframe src="https://www.youtube.com/embed/${m[1]}?autoplay=1" allow="autoplay;fullscreen" allowfullscreen></iframe>`;m=u.match(/vimeo\.com\/(\d+)/);if(m)return`<iframe src="https://player.vimeo.com/video/${m[1]}?autoplay=1" allow="autoplay;fullscreen" allowfullscreen></iframe>`;return`<video src="${u}" controls autoplay></video>`}
-const modal=$('#modal');modal.onclick=()=>{modal.classList.remove('open');$('#mbox').innerHTML=''};
-$$('.card').forEach(c=>{const p=PROJECTS[c.dataset.i];c.onclick=e=>{if(p.video){e.preventDefault();$('#mbox').innerHTML=embed(p.video);modal.classList.add('open')}}});
+function embed(u){if(/adobe\.io|player\.|\/embed/.test(u)&&!/youtu/.test(u))return`<iframe src="${u}" allow="autoplay;fullscreen" allowfullscreen></iframe>`;let m=u.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/);if(m)return`<iframe src="https://www.youtube.com/embed/${m[1]}?autoplay=1" allow="autoplay;fullscreen" allowfullscreen></iframe>`;m=u.match(/vimeo\.com\/(\d+)/);if(m)return`<iframe src="https://player.vimeo.com/video/${m[1]}?autoplay=1" allow="autoplay;fullscreen" allowfullscreen></iframe>`;return`<video src="${u}" controls autoplay></video>`}
+const modal=$('#modal');modal.onclick=e=>{if(e.target.id==='mlink')return;modal.classList.remove('open');$('#mbox').innerHTML=''};
+addEventListener('keydown',e=>{if(e.key==='Escape')modal.click()});
+$$('.card').forEach(c=>{const p=PROJECTS[c.dataset.i];c.onclick=e=>{if(p.video){e.preventDefault();$('#mbox').innerHTML=embed(p.video);$('#mlink').href=p.link||'#';$('#mlink').style.display=p.link?'':'none';modal.classList.add('open')}}});
 // ---------- cursor ----------
 const cur=$('.cur');let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
 addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});

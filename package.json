@@ -1,0 +1,11 @@
+{
+  "name": "shady-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-behance.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

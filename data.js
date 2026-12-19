@@ -35,7 +35,7 @@ window.EXPERIENCE = [
     text: "Producing up to 5–6 videos a day, combining AI video generation with traditional editing to move fast without losing quality." },
   { role: "Video Producer & Graphic Design", company: "Life Air — Alexandria (On-site)", date: "Feb 2025 – Dec 2025",
     text: "Ran the full production cycle: scripting, filming, editing and publishing across social channels, plus client communication and design support." },
-  { role: "Video Editor", company: "Family Marketing — Alexandria (Remote)", date: "Mar 2021 – Mar 2024",
+  { role: "Video Editor", company: "Family Marketing — Alexandria (Remote)", date: "Jan 2024 – Jan 2025",
     text: "Edited marketing and social videos for many clients, and grew into videography alongside editing." },
   { role: "Freelance Video Producer", company: "Alexandria & Nuweiba", date: "Ongoing",
     text: "Salah Rabea Beauty Center: concept, script, filming and edit that reached 1.5M views. Ali Baba Camp: two promo films." },

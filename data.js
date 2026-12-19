@@ -31,7 +31,7 @@ window.PROFILE = {
 window.EXPERIENCE = [
   { role: "AI Video Editor & Creative Director", company: "Nubaro Agency — Alexandria", date: "Nov 2026 – Present",
     text: "Leading creative direction for client video content, editing promos and social videos, and building AI video generation workflows." },
-  { role: "Video Editor & AI Video Generation", company: "Sidekicker — Kuwait (Remote)", date: "Mar 2026 – Present",
+  { role: "Video Editor & AI Content Creator", company: "Sidekicker — Kuwait (Remote)", date: "Aug 2024 – Present",
     text: "Producing up to 5–6 videos a day, combining AI video generation with traditional editing to move fast without losing quality." },
   { role: "Video Producer & Graphic Design", company: "Life Air — Alexandria (On-site)", date: "Feb 2025 – Dec 2025",
     text: "Ran the full production cycle: scripting, filming, editing and publishing across social channels, plus client communication and design support." },

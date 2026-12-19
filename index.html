@@ -122,16 +122,16 @@ section{padding:150px 4vw;position:relative}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:3vw}
 .fcard{display:block;cursor:pointer}
 .fcard .frm{position:relative;aspect-ratio:808/632;overflow:hidden;border-radius:6px;background:var(--ink2)}
-.fcard img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 1.4s cubic-bezier(.2,.8,.2,1),filter .8s;filter:saturate(.9)}
-.fcard:hover img{transform:scale(1);filter:saturate(1.05)}
+.fcard img{width:100%;height:100%;object-fit:contain;transition:filter .6s}
+.fcard:hover img{filter:brightness(.6)}
 .fcard .frm:before,.fcard .frm:after{content:"";position:absolute;left:0;right:0;height:0;background:var(--ink);z-index:2;transition:height .6s cubic-bezier(.7,0,.2,1)}
 .fcard .frm:before{top:0}.fcard .frm:after{bottom:0}
-.fcard:hover .frm:before,.fcard:hover .frm:after{height:9%}
+
 .fcard .play{position:absolute;left:50%;top:50%;z-index:3;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;display:grid;place-items:center;background:rgba(125,29,44,.88);backdrop-filter:blur(6px);transform:scale(.6);opacity:0;transition:.5s cubic-bezier(.2,.8,.2,1)}
 .fcard:hover .play{transform:none;opacity:1}
 .fcard .play svg{width:22px;margin-left:4px;fill:var(--cream)}
-.fcard .hud{position:absolute;top:14px;left:16px;right:16px;display:flex;justify-content:space-between;z-index:3;color:var(--cream);mix-blend-mode:difference}
-.fcard .info{display:flex;justify-content:space-between;gap:20px;margin-top:22px;align-items:baseline}
+.fcard .hud{display:flex;justify-content:space-between;color:var(--mut);margin-top:16px}
+.fcard .info{display:flex;justify-content:space-between;gap:20px;margin-top:10px;align-items:baseline}
 .fcard h3{font:400 clamp(26px,2.6vw,42px)/1.05 var(--serif);letter-spacing:-.03em}
 .fcard h3 em{font-style:italic;font-weight:300;color:var(--mut)}
 .fcard .cat{color:var(--cognac);white-space:nowrap}
@@ -353,7 +353,7 @@ $('#ticker').innerHTML=[...words,...words].map(w=>`<span>${w}</span><b></b>`).jo
 $('#manifesto').innerHTML=P.about.split(' ').map(w=>`<span class="w">${/AI|5\+|Nubaro/.test(w)?'<em>'+w+'</em>':w} </span>`).join('');
 $('#stats').innerHTML=P.stats.map(s=>`<div class="stat"><b data-v="${s.value}" data-s="${s.suffix}">0</b><span>${s.label}</span></div>`).join('');
 const feat=PROJECTS.filter(p=>p.featured),rest=PROJECTS;
-$('#feat').innerHTML=feat.map(p=>{const i=PROJECTS.indexOf(p);return`<a class="fcard" data-i="${i}" href="${p.link}" target="_blank" rel="noopener"><div class="frm"><div class="hud mono"><span>${pad(i+1)} / ${pad(PROJECTS.length)}</span><span>${p.category} · ${pad((p.videos||[]).length)} films</span></div><img src="${p.image}" alt="${p.title}" loading="lazy"><span class="play">${playSvg}</span></div><div class="info"><h3>${p.title} <em>— ${p.subtitle}</em></h3></div></a>`}).join('');
+$('#feat').innerHTML=feat.map(p=>{const i=PROJECTS.indexOf(p);return`<a class="fcard" data-i="${i}" href="${p.link}" target="_blank" rel="noopener"><div class="frm"><img src="${p.image}" alt="${p.title}" loading="lazy"><span class="play">${playSvg}</span></div><div class="hud mono"><span>${pad(i+1)} / ${pad(PROJECTS.length)}</span><span>${p.category} · ${pad((p.videos||[]).length)} films</span></div><div class="info"><h3>${p.title} <em>— ${p.subtitle}</em></h3></div></a>`}).join('');
 $('#count').textContent=`${pad(PROJECTS.length)} projects`;
 $('#list').innerHTML=rest.map((p,i)=>`<a class="irow" data-i="${i}" href="${p.link}" target="_blank" rel="noopener"><span class="n mono">${pad(i+1)}</span><h4>${p.title}</h4><span class="c mono">${p.category}</span><span class="go mono">${pad((p.videos||[]).length)} films ▶</span><div class="thumb"><img src="${p.image}" alt="" loading="lazy"></div></a>`).join('');
 const wave=()=>Array.from({length:28},()=>`<i style="height:${20+Math.random()*80}%"></i>`).join('');
@@ -423,7 +423,6 @@ function start(){
   $$('.stat b').forEach(b=>{const t=+b.dataset.v,d=t%1?1:0,o={v:0};gsap.to(o,{v:t,duration:2.2,ease:'power3.out',scrollTrigger:{trigger:b,start:'top 88%'},onUpdate:()=>b.innerHTML=o.v.toFixed(d)+`<sup>${b.dataset.s}</sup>`})});
   $$('.head h2').forEach(h=>gsap.from(h,{yPercent:40,opacity:0,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 90%'}}));
   $$('.fcard').forEach((c,i)=>gsap.from(c,{y:120,opacity:0,duration:1.4,delay:i*.12,ease:'expo.out',scrollTrigger:{trigger:c,start:'top 92%'}}));
-  $$('.fcard img').forEach(im=>gsap.fromTo(im,{yPercent:-5},{yPercent:5,ease:'none',scrollTrigger:{trigger:im,scrub:true}}));
   $$('.irow').forEach(r=>gsap.from(r,{opacity:0,y:40,duration:.9,ease:'power3.out',scrollTrigger:{trigger:r,start:'top 94%'}}));
   $$('.reveal').forEach(el=>gsap.from(el,{y:60,opacity:0,duration:1.1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 90%'}}));
   $$('.clip').forEach(c=>gsap.from(c,{clipPath:'inset(0 100% 0 0)',duration:1.3,ease:'expo.inOut',scrollTrigger:{trigger:c,start:'top 88%'}}));

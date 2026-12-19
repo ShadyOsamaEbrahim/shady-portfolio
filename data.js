@@ -7,11 +7,11 @@
 
 window.PROFILE = {
   name: "Shady Osama",
-  role: "Video Editor & Motion Designer",
+  role: "AI Video Editor & Creative Director",
   location: "Alexandria, Egypt",
-  tagline: "I turn raw footage into stories people can't scroll past.",
+  tagline: "I turn raw footage into videos people actually watch.",
   about:
-    "Video editor with 5+ years producing promotional videos and social media content from concept to final delivery: scripting, filming, editing and AI-assisted video generation. I cut for rhythm, emotion and retention. Every frame has a job. I also studied front-end development, so I understand the screens my videos end up on.",
+    "5+ years producing promos and social content from concept to delivery: scripting, storyboard, filming, editing and AI video generation. Currently AI Video Editor & Creative Director at Nubaro Agency, Alexandria. I cut for rhythm, emotion and retention. Every frame has a job. I also studied front-end development, so I understand the screens my videos end up on.",
   photo: "avatar.jpg", // your photo / AI avatar (put the file next to index.html)
   email: "shadyosamaebrahim@gmail.com",
   whatsapp: "201210720322", // no +
@@ -43,13 +43,30 @@ window.EXPERIENCE = [
 
 window.PROJECTS = [
   {
+    title: "Waterfront by Missoni",
+    subtitle: "AI Real Estate Video Campaign",
+    category: "AI Video",
+    image: "https://mir-s3-cdn-cf.behance.net/project_modules/1400/d8d72f260181207.6b25c148ec3fe.png",
+    link: "https://www.behance.net/gallery/260181207/Waterfront-by-Missoni-AI-Real-Estate-Video-Campaign",
+    video: "https://www-ccv.adobe.io/v1/player/ccv/AvZ9gKHMbuC/embed?api_key=behance1&bgcolor=%23000000",
+    featured: true,
+  },
+  {
+    title: "The Woodland Residences",
+    subtitle: "90-Day AI Video Campaign",
+    category: "AI Video",
+    image: "https://mir-s3-cdn-cf.behance.net/project_modules/1400/154fc9260181287.6b262e8a4ee71.png",
+    link: "https://www.behance.net/gallery/260181287/The-Woodland-Residences-90-Day-AI-Video-Campaign",
+    video: "https://www-ccv.adobe.io/v1/player/ccv/PyoMmsXmm4i/embed?api_key=behance1&bgcolor=%23000000",
+    featured: true,
+  },
+  {
     title: "AI From A to Z",
     subtitle: "Complete AI Video Production",
     category: "AI Video",
     image: "https://mir-s3-cdn-cf.behance.net/projects/original/6bea87253983331.Y3JvcCwxMzgwLDEwODAsMzQsMA.jpg",
     link: "https://www.behance.net/gallery/253983331/AI-From-A-to-Z-Complete-AI-Video-Production",
     video: "https://www-ccv.adobe.io/v1/player/ccv/KIVNBYoiGcP/embed?api_key=behance1&bgcolor=%23000000",
-    featured: true,
   },
   {
     title: "Nuweiba Camp",
@@ -58,7 +75,6 @@ window.PROJECTS = [
     image: "https://mir-s3-cdn-cf.behance.net/projects/original/f8f304253984331.Y3JvcCwxMzgwLDEwODAsMzAsMA.jpg",
     link: "https://www.behance.net/gallery/253984331/Nuweiba-Camp-Cinematic-Video-Production",
     video: "https://www-ccv.adobe.io/v1/player/ccv/GGpGI2A-cog/embed?api_key=behance1&bgcolor=%23000000",
-    featured: true,
   },
   {
     title: "Zumba Coach",
@@ -106,7 +122,7 @@ window.SERVICES = [
   { icon: "▶", title: "Promo & Ads", text: "High-converting commercials and brand promos cut for impact in the first 3 seconds." },
   { icon: "◉", title: "Social Media Content", text: "Reels, TikToks and Shorts with hooks, captions, sound design and pacing built for retention." },
   { icon: "✦", title: "Motion Graphics", text: "Animated titles, kinetic typography and explainer visuals in After Effects." },
-  { icon: "◈", title: "AI Video Production", text: "End-to-end AI workflows: image-to-video, generated scenes, voice and full AI-driven edits." },
+  { icon: "◈", title: "AI Video Campaigns", text: "End-to-end AI workflows for brands and real estate: storyboard, AI characters, image-to-video, voice-over and full campaign edits." },
   { icon: "◐", title: "Color & Sound", text: "Cinematic grading and clean audio mixing that make footage feel premium." },
   { icon: "⌘", title: "Web Know-how", text: "Front-end background — I speak the language of landing pages, UI and digital campaigns." },
 ];

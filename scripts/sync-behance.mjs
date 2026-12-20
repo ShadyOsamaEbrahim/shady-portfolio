@@ -66,9 +66,13 @@ async function fromBrowser(rss) {
       if (m) { try { full = JSON.parse(`"${m[1]}"`); } catch { full = m[1]; } }
       // Behance double-escapes this field, so undo what JSON.parse left behind.
       full = full.replace(/\\n/g, '\n').replace(/\\"/g, '"').replace(/\\\//g, '/')
-        .replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'");
+        .replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'")
+        .replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16)));
+      // Sometimes Behance serves this text with symbols like — and • turned into "?".
+      // Don't let that broken copy overwrite the good text the site already has.
+      const garbled = /\s\?\s|\uFFFD/.test(full);
       const fallback = rss.find(r => r.id === p.id);
-      out.push({ ...p, videos, description: full || fallback?.description || '' });
+      out.push({ ...p, videos, garbled, description: garbled ? '' : (full || fallback?.description || '') });
       log(`${p.id} ${videos.length} videos`);
     }
     return out;
@@ -123,7 +127,8 @@ const projects = source.map(p => {
   const o = overrides[p.id] || {};
   const prev = previous.find(x => x.link?.includes(`/gallery/${p.id}/`)) || {};
   const { title, subtitle } = splitTitle(p.fullTitle);
-  const parsed = parseDescription(p.description || '');
+  const parsed = p.garbled ? {} : parseDescription(p.description || '');
+  if (p.garbled) log(`${p.id} text came back garbled, keeping the previous description`);
   const videos = p.videos?.length ? p.videos : (prev.videos || []);
   return {
     title: o.title || title,

@@ -13,6 +13,7 @@ window.PROFILE = {
   photo: "profile.jpg", // same photo as Behance & LinkedIn
   email: "shadyosamaebrahim@gmail.com",
   whatsapp: "201210720322", // no +
+  cv: "Shady_Osama_CV.pdf", // CV file next to index.html (leave "" to hide the buttons)
   links: {
     behance: "https://www.behance.net/shadyosama10",
     linkedin: "https://www.linkedin.com/in/shady-osama-ab3925337/",

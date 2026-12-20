@@ -275,7 +275,7 @@ footer{background:var(--ink);color:var(--mut);padding:26px 4vw;display:flex;just
       <span class="bar"></span>
       <div><p id="tagline"></p><small>AI video campaigns · Promos · Reels · Motion</small></div>
     </div>
-    <div class="cta fade"><a href="#work" class="btn wine">Watch the work <span class="ar">→</span></a><a href="#contact" class="btn">Start a project</a></div>
+    <div class="cta fade"><a href="#work" class="btn wine">Watch the work <span class="ar">→</span></a><a href="#contact" class="btn">Start a project</a><a class="btn cvbtn" download>Download CV <span class="ar">↓</span></a></div>
   </div>
   <div class="vf fade-in">
     <span class="c c1"></span><span class="c c2"></span><span class="c c3"></span><span class="c c4"></span>
@@ -363,7 +363,8 @@ $('#svc').innerHTML=SERVICES.map((s,i)=>`<div class="srow reveal"><span class="n
 $('#sk-video').innerHTML=SKILLS.video.map(s=>`<span>${s}</span>`).join('');
 $('#sk-web').innerHTML=SKILLS.web.map(s=>`<span>${s}</span>`).join('');
 if(P.email){$('#mail').textContent=P.email;$('#mail').href='mailto:'+P.email}
-const L=[];if(P.whatsapp)L.push(`<a class="btn" href="https://wa.me/${P.whatsapp}" target="_blank" rel="noopener">WhatsApp ↗</a>`);
+document.querySelectorAll('.cvbtn').forEach(a=>{if(P.cv)a.href=P.cv;else a.style.display='none'});
+const L=[];if(P.cv)L.push(`<a class="btn" href="${P.cv}" download>Download CV ↓</a>`);if(P.whatsapp)L.push(`<a class="btn" href="https://wa.me/${P.whatsapp}" target="_blank" rel="noopener">WhatsApp ↗</a>`);
 Object.entries(P.links).forEach(([k,v])=>{if(v)L.push(`<a class="btn" href="${v}" target="_blank" rel="noopener">${k[0].toUpperCase()+k.slice(1)} ↗</a>`)});
 $('#links').innerHTML=L.join('');
 // ---------- timecode ----------

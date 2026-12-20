@@ -38,7 +38,7 @@ window.PROJECTS = [
     "category": "AI Video",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/43d6b1253983331.Y3JvcCwxNjE2LDEyNjQsMCww.png",
     "link": "https://www.behance.net/gallery/253983331/AI-From-A-to-Z-Complete-AI-Video-Production",
-    "description": "A complete AI video production workflow, documented from A to Z ? starting with the initial idea and script, followed by AI-generated visuals, voice-over, editing, and the final video. Every step, file, prompt, and creative decision is organized in one complete project workflow.",
+    "description": "A complete AI video production workflow, documented from A to Z — starting with the initial idea and script, followed by AI-generated visuals, voice-over, editing, and the final video. Every step, file, prompt, and creative decision is organized in one complete project workflow.",
     "videos": [
       "KIVNBYoiGcP",
       "Hw-Bw7hRHX_",
@@ -72,7 +72,7 @@ window.PROJECTS = [
     "category": "Social Media",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/8d5575242643597.Y3JvcCwxNjE2LDEyNjQsMCww.png",
     "link": "https://www.behance.net/gallery/242643597/Fitness-Storytelling-Video-Edit-Zumba-Coach",
-    "description": "This project is a collaborative storytelling video with a Zumba coach, focused on delivering fitness advice in an engaging and motivational way. The video combines workout visuals with educational tips, aiming to connect with the audience emotionally while keeping the energy high. My role in this project included: ? Story-driven video editing ? Structuring the narrative flow ? Music and dialogue synchronization ? Visual pacing to enhance engagement ? Color correction and final polish Software used: Adobe Premiere Pro Adobe After Effects This type of content is ideal for social media platforms such as Reels, Shorts, and TikTok.",
+    "description": "This project is a collaborative storytelling video with a Zumba coach, focused on delivering fitness advice in an engaging and motivational way. The video combines workout visuals with educational tips, aiming to connect with the audience emotionally while keeping the energy high.",
     "videos": [
       "QF_Wxx9jRPU",
       "IcpUNiv_Jm6",
@@ -88,7 +88,8 @@ window.PROJECTS = [
       "Color correction and final polish"
     ],
     "tools": [
-      "Premiere Pro Adobe After Effects This type of content is ideal for social media platforms such as Reels, Shorts, and TikTok."
+      "Premiere Pro",
+      "After Effects"
     ]
   },
   {
@@ -97,7 +98,7 @@ window.PROJECTS = [
     "category": "Motion Graphics",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/e3c5c4242648159.Y3JvcCwxNjE2LDEyNjQsMCww.png",
     "link": "https://www.behance.net/gallery/242648159/Storytelling-Motion-Graphics-Video-With-After-Effects",
-    "description": "This project focuses on storytelling through video editing and motion graphics, using visual elements to clearly deliver messages and ideas. The edit relies on narrative structure, text animation, and visual pacing to keep the viewer engaged from start to finish. My role included: ? Story-driven video editing ? Motion graphics created in After Effects ? Text animation and visual emphasis ? Rhythm, pacing, and transitions ? Color correction and final polish Software used: Adobe After Effects Adobe Premiere Pro",
+    "description": "This project focuses on storytelling through video editing and motion graphics, using visual elements to clearly deliver messages and ideas. The edit relies on narrative structure, text animation, and visual pacing to keep the viewer engaged from start to finish.",
     "videos": [
       "QFGfyHem4Wt",
       "Vw89vx6MGAo",
@@ -118,7 +119,8 @@ window.PROJECTS = [
       "Color correction and final polish"
     ],
     "tools": [
-      "After Effects Adobe Premiere Pro"
+      "After Effects",
+      "Premiere Pro"
     ]
   },
   {
@@ -127,7 +129,7 @@ window.PROJECTS = [
     "category": "AI Video",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/db0c91242650351.Y3JvcCwxNjE2LDEyNjQsMCww.png",
     "link": "https://www.behance.net/gallery/242650351/AI-Image-to-Video-Edit-Creative-Video-Editing",
-    "description": "This project explores transforming still images into dynamic video content using AI tools, followed by professional video editing to create a smooth and engaging final result. The process involved converting images into video sequences with AI, then enhancing them through editing, pacing, transitions, and visual storytelling. My role included: ? AI-assisted image to video generation ? Video editing and sequencing ? Visual pacing and transitions ? Color correction and enhancement ? Final storytelling polish Software &amp; tools used: AI image-to-video tools Adobe Premiere Pro Adobe After Effects",
+    "description": "This project explores transforming still images into dynamic video content using AI tools, followed by professional video editing to create a smooth and engaging final result. The process involved converting images into video sequences with AI, then enhancing them through editing, pacing, transitions, and visual storytelling.",
     "videos": [
       "9xyFWUMpJxS",
       "UE57awQZjuB"
@@ -140,7 +142,9 @@ window.PROJECTS = [
       "Final storytelling polish"
     ],
     "tools": [
-      "AI image-to-video tools Adobe Premiere Pro Adobe After Effects"
+      "AI image-to-video tools",
+      "Premiere Pro",
+      "After Effects"
     ]
   },
   {

@@ -7,11 +7,18 @@ window.PROJECTS = [
     "category": "AI Video",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/04b313260181207.Y3JvcCwxNjE2LDEyNjQsMCww.png",
     "link": "https://www.behance.net/gallery/260181207/Waterfront-by-Missoni-AI-Real-Estate-Video-Campaign",
-    "description": "Two launch reels for Waterfront by Missoni on Al Reem Island, Abu Dhabi, produced for 4Front Realty. Every shot starts from the developer's own film and renders, then goes through storyboard, AI characters, image-to-video, voice-over and edit, in English and Arabic.",
+    "description": "Five storylines and nine films for Waterfront by Missoni on Al Reem Island, Abu Dhabi, produced for 4Front Realty. Every shot starts from the developer's own film and renders, then goes through storyboard, AI characters, image-to-video, voice-over and edit, in English and Arabic.",
     "videos": [
-      "AvZ9gKHMbuC",
-      "7wTpPy7s4Pt",
-      "QSpqfzQNej5"
+      "M-cem-od_ma",
+      "RP5_j3Kg6rq",
+      "PY2Fb78Q7UF",
+      "2_Pnm66q_j4",
+      "Fh7fHiMKjvw",
+      "Rf6c9mYIuDW",
+      "LnMK22KFfjf",
+      "JsLmcBFWZEx",
+      "NmtyeMFQiBQ",
+      "5Bcde89Tgbs"
     ],
     "featured": true
   },
@@ -21,14 +28,26 @@ window.PROJECTS = [
     "category": "AI Video",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/7000ab260181287.Y3JvcCwxNjE2LDEyNjQsMCww.png",
     "link": "https://www.behance.net/gallery/260181287/The-Woodland-Residences-90-Day-AI-Video-Campaign",
-    "description": "A 90-day social campaign for The Woodland Residences, produced for 4Front Realty. One recurring family, real villa footage and AI-generated scenes: a hero film, \"The Wall\", followed by weekly storylines that pair a family moment with a film about how the space works. Delivered in English and Arabic, reel and feed.",
+    "description": "A 90-day social campaign for The Woodland Residences, produced for 4Front Realty. One recurring family, real villa footage and AI-generated scenes: a hero film, \"The Wall\", followed by weekly storylines that pair a family moment with a film about how the space works: nine storylines and 18 films in total. Delivered in English and Arabic, reel and feed.",
     "videos": [
       "PyoMmsXmm4i",
       "Lba_AH_rSVD",
       "43ckq-hDfXs",
       "EVm5XNNGajh",
       "Vp_CyRHdMSP",
-      "FcsLV8QA5-d"
+      "FcsLV8QA5-d",
+      "Gk9dFzCQDqe",
+      "TTcfrsFK6YC",
+      "JLJAud5I6SJ",
+      "TUJMmShLSYo",
+      "CKrhqLgwN7_",
+      "6q_b8KTHAby",
+      "T9etp7jFC4o",
+      "Sjt5M4kxu6z",
+      "SKMeRtfjf5q",
+      "Q-LpjwqcAyZ",
+      "W7PubQ7GYZL",
+      "Ed88gkn386a"
     ],
     "featured": true
   },

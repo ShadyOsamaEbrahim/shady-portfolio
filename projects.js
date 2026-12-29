@@ -28,13 +28,13 @@ window.PROJECTS = [
     "category": "AI Video",
     "image": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/7000ab260181287.Y3JvcCwxNjE2LDEyNjQsMCww.png",
     "link": "https://www.behance.net/gallery/260181287/The-Woodland-Residences-90-Day-AI-Video-Campaign",
-    "description": "A 90-day social campaign for The Woodland Residences, produced for 4Front Realty. One recurring family, real villa footage and AI-generated scenes: a hero film, \"The Wall\", followed by weekly storylines that pair a family moment with a film about how the space works: nine storylines and 18 films in total. Delivered in English and Arabic, reel and feed.",
+    "description": "A 90-day social campaign for The Woodland Residences, produced for 4Front Realty. One recurring family, real villa footage and AI-generated scenes: a hero film, \"The Wall\", followed by weekly storylines that pair a family moment with a film about how the space works, plus two story films: 20 films in total. Delivered in English and Arabic, reel and feed.",
     "videos": [
       "PyoMmsXmm4i",
       "Lba_AH_rSVD",
-      "43ckq-hDfXs",
-      "EVm5XNNGajh",
-      "Vp_CyRHdMSP",
+      "NDAVcQI5g_r",
+      "GcpmWJK92wc",
+      "Ld5S2J4v4nE",
       "FcsLV8QA5-d",
       "Gk9dFzCQDqe",
       "TTcfrsFK6YC",
@@ -47,7 +47,9 @@ window.PROJECTS = [
       "SKMeRtfjf5q",
       "Q-LpjwqcAyZ",
       "W7PubQ7GYZL",
-      "Ed88gkn386a"
+      "Ed88gkn386a",
+      "KwPzqTUPw9z",
+      "PVpu_IxKIiE"
     ],
     "featured": true
   },
